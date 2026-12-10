@@ -91,5 +91,5 @@ The part I enjoy most is working with numbers, identifying trends and investigat
 
 ## Connect With Me
 
-- [LinkedIn]([https://www.linkedin.com/in/ajevan-ratnarajah-90585119])
+- [LinkedIn](https://www.linkedin.com/in/ajevan-ratnarajah-90585119)
 - [Tableau Public Dashboard](https://public.tableau.com/views/Superstore_Tableau_Dashboard_17947764398080/SuperstoreSalesDashboard?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
